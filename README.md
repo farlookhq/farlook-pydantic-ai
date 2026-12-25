@@ -1,29 +1,28 @@
 <p align="center">
-  <a href="https://farlook.dev"><img src="banner.png" width="100%" alt="Farlook for Pydantic AI"></a>
+  <a href="https://farlook.dev"><img src="https://raw.githubusercontent.com/farlookhq/farlook-pydantic-ai/master/banner.png" width="100%" alt="Farlook for Pydantic AI"></a>
 </p>
 
 <p align="center">Give a Pydantic AI agent search results with typed URLs and short Markdown previews.</p>
 
 <p align="center">
-  <strong>Python 3.12+</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
+  <strong>Python 3.12+</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-pydantic-ai/blob/master/API.md">21 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
 </p>
 
 ## Install
 
-The slim Pydantic AI package is enough to register these tools. From a checkout, use a fresh Python 3.12+ environment:
+The slim Pydantic AI package is enough to register these tools. Install the release in a Python 3.12+ environment:
 
 ```bash
-python -m pip install .
-python -m unittest
+python -m pip install https://github.com/farlookhq/farlook-pydantic-ai/releases/download/v0.1.0/farlook_pydantic_ai-0.1.0-py3-none-any.whl
 ```
 
-The tests use a mock client. For the example, set `FARLOOK_API_KEY` in your
+For the example, set `FARLOOK_API_KEY` in your
 environment to a [workspace key](https://farlook.dev/dashboard/keys) with
 `search` and `extract` access. Live requests use workspace credits.
 
 ## Try it
 
-Run `python example.py` or use the code below. Both work without a language model.
+This example runs without a language model.
 
 ```python
 from pydantic_ai import Agent
@@ -36,6 +35,8 @@ if hits:
 ```
 
 ## Web tools
+
+Use `farlook_pydantic_ai_api` for [all 21 operations](https://github.com/farlookhq/farlook-pydantic-ai/blob/master/API.md). Choose the entries from `api_tools` that your agent needs. The compact interface below keeps responses short.
 
 | Tool | Returns | Scope |
 | :--- | :--- | :--- |
@@ -61,6 +62,13 @@ agent = Agent(tools=[*tools, *archive_tools])
 page = farlook_compare("https://www.php.net/", "2026-12-01", "2026-12-24")
 print(page["from"], page["to"], page["diff"][:500])
 ```
+
+<details>
+<summary><strong>Developer setup and tests</strong></summary>
+
+Run `python -m unittest` in the installed environment. Tests mock HTTP and need no live key.
+
+</details>
 
 <details>
 <summary><strong>Troubleshooting and privacy</strong></summary>
