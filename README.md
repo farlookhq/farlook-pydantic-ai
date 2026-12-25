@@ -10,10 +10,10 @@
 
 ## Install
 
-The slim Pydantic AI package is enough to register these tools. Install the release in a Python 3.12+ environment:
+The slim Pydantic AI package is enough to register these tools. Install [the package from PyPI](https://pypi.org/project/farlook-pydantic-ai/) in a Python 3.12+ environment:
 
 ```bash
-python -m pip install https://github.com/farlookhq/farlook-pydantic-ai/releases/download/v0.1.0/farlook_pydantic_ai-0.1.0-py3-none-any.whl
+python -m pip install farlook-pydantic-ai
 ```
 
 For the example, set `FARLOOK_API_KEY` in your
