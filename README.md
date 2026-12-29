@@ -5,7 +5,7 @@
 <p align="center">Give a Pydantic AI agent search results with typed URLs and short Markdown previews.</p>
 
 <p align="center">
-  <strong>Python 3.12+</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-pydantic-ai/blob/master/API.md">21 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
+  <strong>Python 3.12+</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-pydantic-ai/blob/master/API.md">27 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
 </p>
 
 ## Install
@@ -36,7 +36,7 @@ if hits:
 
 ## Web tools
 
-Use `farlook_pydantic_ai_api` for [all 21 operations](https://github.com/farlookhq/farlook-pydantic-ai/blob/master/API.md). Choose the entries from `api_tools` that your agent needs. The compact interface below keeps responses short.
+Use `farlook_pydantic_ai_api` for [all 27 operations](https://github.com/farlookhq/farlook-pydantic-ai/blob/master/API.md). Choose the entries from `api_tools` that your agent needs. The compact interface below keeps responses short.
 
 | Tool | Returns | Scope |
 | :--- | :--- | :--- |

@@ -43,7 +43,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
 
         Agent(tools=api.api_tools)
         registry = {tool.name: tool for tool in api.api_tools}
-        self.assertEqual(len(CASES), 21)
+        self.assertEqual(len(CASES), 27)
         for k, case in CASES.items():
             with self.subTest(operation=k):
                 args = case["args"]
@@ -59,7 +59,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
                 result = tool.function(**args)
                 self.assertEqual(result, {"marker": k})
                 check(self, send.call_args, case)
-        self.assertEqual(send.call_count, 21)
+        self.assertEqual(send.call_count, 27)
 
     @patch.dict("os.environ", FARLOOK_API_KEY="test")
     @patch("httpx.request")
@@ -86,6 +86,8 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         for key, args in [
             ("batch_extract", {"urls": [url, url]}),
             ("job", {"job_id": "../usage"}),
+            ("data_method", {"platform": "../usage", "method": "item"}),
+            ("data_call", {"platform": "store", "method": "item", "params_json": "[]"}),
             ("create_monitor", {"url": url, "interval_seconds": 60, "confirm": True}),
             ("get_monitor", {"monitor_id": "wrong"}),
             ("logs", {"cursor": "0"}),

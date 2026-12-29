@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "farlook-pydantic-ai"
-version = "0.1.0"
+version = "0.2.0"
 description = "Farlook web search and extraction for Pydantic AI"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = ["httpx>=0.28,<1", "farlook-sdk>=0.2,<0.3", "pydantic-ai-slim>=2.84,<3"]
+dependencies = ["httpx>=0.28,<1", "farlook-sdk>=0.2,<0.4", "pydantic-ai-slim>=2.84,<3"]
 
 authors = [{name = "Farlook"}]
 keywords = ["farlook", "pydantic-ai", "web-search", "markdown", "web-archive"]
